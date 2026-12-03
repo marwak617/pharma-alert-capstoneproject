@@ -501,7 +501,7 @@ python scripts\build_tables.py
 
 > 📸 **Capture à insérer** : exécution de `build_tables.py` (Go facturés et nombre de lignes de `drug_mapping` et `faers_flat`)
 >
-> ![build_tables](images/06_build_tables.png)
+> ![build_tables](images/06_build_tables_2.png)
 
 ### 6.7 Test des outils SQL
 
@@ -520,7 +520,7 @@ python -m mcp_server.server
 
 > Serveur MCP en écoute sur le port 8001
 >
-> ![Serveur MCP](images/08_mcp_server.png)
+> ![Serveur MCP](images/08_mcp_server_2.png)
 
 ### 6.9 Lancement de l'interface
 
@@ -530,7 +530,7 @@ adk web
 
 > `adk web` démarré et agent `alerte_pharmacovigilance` sélectionné
 >
-> ![adk web](images/09_adk_web_agent.png)
+> ![adk web](images/09_adk_web_agent_2.png)
 
 ---
 
