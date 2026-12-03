@@ -379,7 +379,7 @@ SELECT f.report_id, ANY_VALUE(f.receive_date) AS date_reception,
        ANY_VALUE(f.age) AS age, ANY_VALUE(f.sex) AS sexe,
        LOGICAL_OR(f.is_death) AS deces, LOGICAL_OR(f.is_hosp) AS hospitalisation,
        STRING_AGG(DISTINCT f.substance) AS medicaments_suspects
-FROM `mobileappproject-479713.pharmacovigilance.faers_flat` f
+FROM `mobileappproject-####.pharmacovigilance.faers_flat` f
 JOIN ids USING (report_id)
 WHERE f.receive_date BETWEEN debut_cur AND fin_cur
 GROUP BY f.report_id;
