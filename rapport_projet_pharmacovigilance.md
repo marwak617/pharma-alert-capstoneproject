@@ -465,7 +465,7 @@ cd ..
 
 > `terraform apply` terminé (`Apply complete!` et sorties `dataset`, `service_account`)
 >
-> ![terraform apply](images/02_terraform_apply.png)
+> ![terraform apply](images/02_terraform_apply_2.png)
 
 ### 6.3 Environnement Python
 
