@@ -219,7 +219,7 @@ Chaque requête ci-dessous est exécutée dans la console BigQuery, précédée 
 ```sql
 DECLARE v_substance STRING DEFAULT 'METFORMIN';
 DECLARE v_effet     STRING DEFAULT 'DIARRHOEA';   -- à remplacer par un effet issu de la Q1
-DECLARE fin_cur     DATE DEFAULT (SELECT MAX(receive_date) FROM `mobileappproject-479713.pharmacovigilance.faers_flat`);
+DECLARE fin_cur     DATE DEFAULT (SELECT MAX(receive_date) FROM `mobileappproject-#####.pharmacovigilance.faers_flat`);
 DECLARE debut_cur   DATE DEFAULT DATE_TRUNC(fin_cur, YEAR);
 DECLARE debut_prec  DATE DEFAULT DATE_SUB(debut_cur, INTERVAL 1 YEAR);
 DECLARE fin_prec    DATE DEFAULT DATE_SUB(fin_cur, INTERVAL 1 YEAR);
