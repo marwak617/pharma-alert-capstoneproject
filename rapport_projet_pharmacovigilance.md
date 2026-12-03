@@ -6,8 +6,8 @@
 |---|---|
 | Auteur | Marwa Kharbichi |
 | Date | 03/12/2026 |
-| Contexte | Bootcamp data maroc |
-| Dépôt |  |
+| Contexte | Data Maroc Bootcamp |
+| Dépôt |  | https://github.com/marwak617/pharma-alert-capstoneproject
 
 ---
 
