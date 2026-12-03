@@ -224,7 +224,7 @@ DECLARE debut_cur   DATE DEFAULT DATE_TRUNC(fin_cur, YEAR);
 DECLARE debut_prec  DATE DEFAULT DATE_SUB(debut_cur, INTERVAL 1 YEAR);
 DECLARE fin_prec    DATE DEFAULT DATE_SUB(fin_cur, INTERVAL 1 YEAR);
 DECLARE v_classe    STRING DEFAULT (
-  SELECT drug_class FROM `mobileappproject-479713.pharmacovigilance.drug_mapping`
+  SELECT drug_class FROM `mobileappproject-#####.pharmacovigilance.drug_mapping`
   WHERE substance = v_substance AND drug_class IS NOT NULL
   GROUP BY drug_class ORDER BY COUNT(*) DESC LIMIT 1);
 ```
@@ -239,7 +239,7 @@ DECLARE v_classe    STRING DEFAULT (
 SELECT substance, ANY_VALUE(drug_class) AS classe,
        COUNT(DISTINCT report_id) AS n_rapports,
        ARRAY_AGG(DISTINCT drug_raw LIMIT 5) AS noms_vus
-FROM `mobileappproject-479713.pharmacovigilance.faers_flat`
+FROM `mobileappproject-#####.pharmacovigilance.faers_flat`
 WHERE substance LIKE '%METFORMIN%' OR drug_raw LIKE '%METFORMIN%'
 GROUP BY substance ORDER BY n_rapports DESC LIMIT 10;
 ```
@@ -258,7 +258,7 @@ FROM (
   SELECT effet,
     COUNT(DISTINCT IF(receive_date BETWEEN debut_cur  AND fin_cur,  report_id, NULL)) AS n_cur,
     COUNT(DISTINCT IF(receive_date BETWEEN debut_prec AND fin_prec, report_id, NULL)) AS n_prec
-  FROM `mobileappproject-479713.pharmacovigilance.faers_flat`
+  FROM `mobileappproject-######.pharmacovigilance.faers_flat`
   WHERE substance = v_substance
     AND (receive_date BETWEEN debut_cur AND fin_cur OR receive_date BETWEEN debut_prec AND fin_prec)
   GROUP BY effet)
@@ -284,7 +284,7 @@ LIMIT 10;
 WITH r AS (
   SELECT report_id, LOGICAL_OR(is_serious) AS s, LOGICAL_OR(is_death) AS d,
          LOGICAL_OR(is_hosp) AS h, ANY_VALUE(age) AS age
-  FROM `mobileappproject-479713.pharmacovigilance.faers_flat`
+  FROM `mobileappproject-######.pharmacovigilance.faers_flat`
   WHERE substance = v_substance AND effet = UPPER(v_effet)
     AND receive_date BETWEEN debut_cur AND fin_cur
   GROUP BY report_id)
@@ -316,7 +316,7 @@ WITH base AS (
   SELECT report_id, substance, drug_class, effet,
          CASE WHEN receive_date BETWEEN debut_cur  AND fin_cur  THEN 'courante'
               WHEN receive_date BETWEEN debut_prec AND fin_prec THEN 'precedente' END AS periode
-  FROM `mobileappproject-479713.pharmacovigilance.faers_flat`
+  FROM `mobileappproject-#####.pharmacovigilance.faers_flat`
   WHERE receive_date BETWEEN debut_prec AND fin_cur),
 sc AS (
   SELECT 'medicament' AS portee, periode, report_id, effet FROM base WHERE substance = v_substance AND periode IS NOT NULL
@@ -348,7 +348,7 @@ FROM sc GROUP BY portee, periode ORDER BY portee, periode;
 SELECT FORMAT_DATE('%Y-%m', receive_date) AS mois,
        COUNT(DISTINCT report_id) AS n,
        COUNT(DISTINCT IF(is_serious, report_id, NULL)) AS n_graves
-FROM `mobileappproject-479713.pharmacovigilance.faers_flat`
+FROM `mobileappproject-#####.pharmacovigilance.faers_flat`
 WHERE substance = v_substance AND effet = UPPER(v_effet)
   AND receive_date >= debut_prec
 GROUP BY mois ORDER BY mois;
@@ -371,7 +371,7 @@ GROUP BY mois ORDER BY mois;
 ```sql
 WITH ids AS (
   SELECT DISTINCT report_id
-  FROM `mobileappproject-479713.pharmacovigilance.faers_flat`
+  FROM `mobileappproject-#####.pharmacovigilance.faers_flat`
   WHERE substance = v_substance AND effet = UPPER(v_effet) AND is_serious
     AND receive_date BETWEEN debut_cur AND fin_cur
   LIMIT 10)
