@@ -499,7 +499,7 @@ python scripts/load_drug_event.py --depuis-annee 2024
 python scripts\build_tables.py
 ```
 
-> 📸 **Capture à insérer** : exécution de `build_tables.py` (Go facturés et nombre de lignes de `drug_mapping` et `faers_flat`)
+> Exécution de `build_tables.py` (Go facturés et nombre de lignes de `drug_mapping` et `faers_flat`)
 >
 > ![build_tables](images/06_build_tables_2.png)
 
