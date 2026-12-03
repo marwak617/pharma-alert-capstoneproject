@@ -491,7 +491,7 @@ python scripts/load_drug_event.py --depuis-annee 2024
 
 > fin du chargement (`Terminé : ... drug_event_raw = ... rapports`)
 >
-> ![Chargement](images/05_load_drug_event.png)
+> ![Chargement](images/05_load_drug_event_2.png)
 
 ### 6.6 Construction des tables
 
