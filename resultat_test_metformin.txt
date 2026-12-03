@@ -1,0 +1,283 @@
+(.venv) PS C:\Users\net\Downloads\pharma-alert-adk\pharma-alert-adk> python scripts\smoke_test.py metformin
+
+== donnees_disponibles
+{
+  "debut": "2001-11-13",
+  "fin": "2026-09-30",
+  "n_rapports": 3889024,
+  "derniere_annee_complete": 2025
+}
+
+== resoudre_medicament
+[
+  {
+    "substance": "METFORMIN",
+    "classe": "Biguanide [EPC]",
+    "n_rapports": 20729,
+    "noms_vus": [
+      "GLUCOPHAGE XR",
+      "GLUCOPHAGE",
+      "METFORMIN",
+      "METFORMIN HYDROCHLORIDE",
+      "GLUMETZA"
+    ]
+  },
+  {
+    "substance": "SITAGLIPTIN AND METFORMIN",
+    "classe": "Dipeptidyl Peptidase 4 Inhibitor [EPC]",
+    "n_rapports": 661,
+    "noms_vus": [
+      "ZITUVIMET",
+      "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+      "ZITUVIMET XR",
+      "JANUMET",
+      "JANUMET XR"
+    ]
+  },
+  {
+    "substance": "DAPAGLIFLOZIN AND METFORMIN",
+    "classe": "Sodium-Glucose Cotransporter 2 Inhibitor [EPC]",
+    "n_rapports": 564,
+    "noms_vus": [
+      "DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE",
+      "XIGDUO XR"
+    ]
+  },
+  {
+    "substance": "EMPAGLIFLOZIN AND METFORMIN",
+    "classe": "Sodium-Glucose Cotransporter 2 Inhibitor [EPC]",
+    "n_rapports": 363,
+    "noms_vus": [
+      "EMPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE",
+      "SYNJARDY"
+    ]
+  },
+  {
+    "substance": "METFORMIN\\SITAGLIPTIN",
+    "classe": null,
+    "n_rapports": 226,
+    "noms_vus": [
+      "METFORMIN\\SITAGLIPTIN"
+    ]
+  },
+  {
+    "substance": "EMPAGLIFLOZIN\\METFORMIN HYDROCHLORI
+
+== trouver_hausses
+[
+  {
+    "effet": "GENERALISED TONIC-CLONIC SEIZURE",
+    "n_annee": 31,
+    "n_prec": 0,
+    "variation": null,
+    "nouveau": true
+  },
+  {
+    "effet": "INTENTIONAL SELF-INJURY",
+    "n_annee": 34,
+    "n_prec": 3,
+    "variation": 10.333333333333334,
+    "nouveau": false
+  },
+  {
+    "effet": "HYPOTHERMIA",
+    "n_annee": 138,
+    "n_prec": 16,
+    "variation": 7.625,
+    "nouveau": false
+  },
+  {
+    "effet": "POISONING DELIBERATE",
+    "n_annee": 40,
+    "n_prec": 5,
+    "variation": 7.0,
+    "nouveau": false
+  },
+  {
+    "effet": "PRESCRIBED OVERDOSE",
+    "n_annee": 36,
+    "n_prec": 6,
+    "variation": 5.0,
+    "nouveau": false
+  },
+  {
+    "effet": "FLANK PAIN",
+    "n_annee": 31,
+    "n_prec": 6,
+    "variation": 4.166666666666667,
+    "nouveau": false
+  },
+  {
+    "effet": "AGITATION",
+    "n_annee": 66,
+    "n_prec": 15,
+    "variation": 3.4,
+    "nouveau": false
+  },
+  {
+    "effet": "HAEMOLYTIC ANAEMIA",
+    "n_annee": 35,
+    "n_prec": 8,
+    "variation": 3.375,
+    "nouveau": false
+  },
+  {
+    "effet": "CONGENITAL ANOMALY",
+    "n_annee": 69,
+    "n_prec": 17,
+    "variation": 3.0588235294117645,
+    "nouveau": false
+  },
+  {
+    "effet": "MENTAL STATUS CHANGES",
+
+== evaluer_risque
+[
+  {
+    "n_rapports": 31,
+    "taux_grave": 1.0,
+    "taux_deces": 0.0,
+    "taux_hospitalisation": 1.0,
+    "age_median": 45.0,
+    "score_risque": 31.0
+  }
+]
+
+== comparer_au_marche
+{
+  "classe": "Biguanide [EPC]",
+  "lignes": [
+    {
+      "portee": "classe",
+      "an": 2024,
+      "rapports_total": 152,
+      "rapports_effet": 0,
+      "taux_effet": 0.0
+    },
+    {
+      "portee": "classe",
+      "an": 2025,
+      "rapports_total": 136,
+      "rapports_effet": 1,
+      "taux_effet": 0.007352941176470588
+    },
+    {
+      "portee": "marche",
+      "an": 2024,
+      "rapports_total": 1313690,
+      "rapports_effet": 1150,
+      "taux_effet": 0.0008753967831071258
+    },
+    {
+      "portee": "marche",
+      "an": 2025,
+      "rapports_total": 1302506,
+      "rapports_effet": 1333,
+      "taux_effet": 0.0010234117923449105
+    },
+    {
+      "portee": "medicament",
+      "an": 2024,
+      "rapports_total": 7204,
+      "rapports_effet": 0,
+      "taux_effet": 0.0
+    },
+    {
+      "portee": "medicament",
+      "an": 2025,
+      "rapports_total": 6464,
+      "rapports_effet": 31,
+      "taux_effet": 0.004795792079207921
+    }
+  ]
+}
+
+== detail_effet
+[
+  {
+    "mois": "2025-02",
+    "n": 1,
+    "n_graves": 1
+  },
+  {
+    "mois": "2025-04",
+    "n": 1,
+    "n_graves": 1
+  },
+  {
+    "mois": "2025-05",
+    "n": 1,
+    "n_graves": 1
+  },
+  {
+    "mois": "2025-11",
+    "n": 27,
+    "n_graves": 27
+  },
+  {
+    "mois": "2025-12",
+    "n": 1,
+    "n_graves": 1
+  },
+  {
+    "mois": "2026-03",
+    "n": 1,
+    "n_graves": 1
+  },
+  {
+    "mois": "2026-04",
+    "n": 11,
+    "n_graves": 11
+  },
+  {
+    "mois": "2026-07",
+    "n": 1,
+    "n_graves": 1
+  },
+  {
+    "mois": "2026-09",
+    "n": 2,
+    "n_graves": 2
+  }
+]
+
+== exemples_rapports
+[
+  {
+    "report_id": "26025313",
+    "date_reception": "2025-11-11",
+    "age": 45.0,
+    "sexe": null,
+    "deces": false,
+    "hospitalisation": true,
+    "medicaments_suspects": "QUETIAPINE,LOPERAMIDE,MELOXICAM,BUPROPION,LAMOTRIGINE,AMITRIPTYLINE,METFORMIN,HYDROXYZINE,PRAZOSIN,BUSPIRONE,DOXEPIN,DULOXETINE"
+  },
+  {
+    "report_id": "26039801",
+    "date_reception": "2025-11-13",
+    "age": 45.0,
+    "sexe": "2",
+    "deces": false,
+    "hospitalisation": true,
+    "medicaments_suspects": "QUETIAPINE,LAMOTRIGINE,METFORMIN,BUPROPION,AMITRIPTYLINE,MELOXICAM,BUSPIRONE,DULOXETINE,PRAZOSIN,DOXEPIN,LOPERAMIDE,HYDROXYZINE"
+  },
+  {
+    "report_id": "25281899",
+    "date_reception": "2025-05-08",
+    "age": 68.0,
+    "sexe": "1",
+    "deces": false,
+    "hospitalisation": true,
+    "medicaments_suspects": "INDAPAMIDE,METFORMIN,OMEPRAZOLE"
+  },
+  {
+    "report_id": "26005819",
+    "date_reception": "2025-11-06",
+    "age": 45.0,
+    "sexe": "2",
+    "deces": false,
+    "hospitalisation": true,
+    "medicaments_suspects": "MELOXICAM,HYDROXYZINE,QUETIAPINE,AMITRIPTYLINE,PRAZOSIN,DULOXETINE,LOPERAMIDE,BUSPIRONE,DOXEPIN,METFORMIN,BUPROPION,LAMOTRIGINE"
+  },
+  {
+    "report_id": "26062956",
