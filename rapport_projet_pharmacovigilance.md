@@ -399,11 +399,11 @@ GROUP BY f.report_id;
 
 | Question | Constat principal |
 |---|---|
-| Q1 – QUOI | _[à compléter]_ |
-| Q2 – GRAVITÉ | _[à compléter]_ |
-| Q3 – MÉDICAMENT / CLASSE / MARCHÉ | _[à compléter]_ |
-| Q4 – DEPUIS QUAND | _[à compléter]_ |
-| Q5 – CONTEXTE | _[à compléter]_ |
+| Q1 – QUOI | Les résultats montrent une augmentation importante de plusieurs effets indésirables associés à la metformine par rapport à la période précédente. Les hausses les plus marquées concernent la rétinite (44 rapports contre 4), le lupus vulgaire (54 contre 5), l'œdème pulmonaire (31 contre 4) et la présyncope (36 contre 5). Ces augmentations constituent des signaux à surveiller en pharmacovigilance, notamment pour identifier les effets nécessitant une investigation plus approfondie. |
+| Q2 – GRAVITÉ |Sur les 41 rapports analysés concernant l'augmentation de la vitesse de sédimentation des globules rouges, 100 % sont considérés comme graves et hospitalisés, tandis que 95,1 % sont associés à un décès. L'âge médian des patients est de 43 ans. Le score de risque obtenu est de 80, ce qui indique un niveau de gravité particulièrement élevé dans les rapports étudiés. |
+| Q3 – MÉDICAMENT / CLASSE / MARCHÉ | Les résultats montrent que la proportion de rapports associés à l'effet étudié (diarrhée) diminue pour la metformine, passant d'environ 10,4 % à 8,8 %. Pour sa classe thérapeutique, cette proportion reste stable autour de 16,5 %, tandis qu'au niveau du marché, elle connaît une légère augmentation, passant d'environ 3,22 % à 3,25 %. Cela suggère que le signal ne concerne pas uniquement la metformine et mérite d'être étudié à l'échelle de sa classe et du marché. |
+| Q4 – DEPUIS QUAND | L'évolution mensuelle des rapports liés à la diarrhée montre que le phénomène est présent tout au long de la période étudiée, de janvier à août 2025. Le mois de juillet présente le nombre le plus élevé de déclarations, avec 101 rapports, dont 87 graves. Cette évolution montre une fluctuation du nombre de signalements, avec une concentration particulièrement importante en juillet.|
+| Q5 – CONTEXTE |L'analyse des exemples de rapports graves montre des situations concernant aussi bien des femmes que des hommes. Parmi les trois cas présentés, deux concernent des femmes et un concerne un homme. Les rapports comportent des situations d'hospitalisation et de décès, ce qui souligne l'importance d'examiner les caractéristiques des patients et les médicaments suspectés afin de mieux comprendre le contexte de survenue des effets indésirables.|
 
 ---
 
